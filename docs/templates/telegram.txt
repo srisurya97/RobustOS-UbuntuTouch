@@ -1,0 +1,27 @@
+RobustOS-UbuntuTouch | <VERSION> | Ubuntu Touch 26.04 | mi8937
+
+📱Device: Redmi 4X (santoni), Note 5A Prime / Y1 (ugg)
+👨‍💻Author: @VSS997
+📅Build Date: <December 27, 2026>
+🐧Kernel: Mainline Linux 7.4
+⚙️Base: Ubuntu 26.04 LTS, Lomiri
+
+📋Changelog:
+- <short, one line each, at most seven>
+
+📝Credits
+• UBports, Lomiri and Ubuntu
+• Thanks @me_cafebabe for Mi8937 trees
+• Thanks @adiyat580 for ugg testing
+
+🗒Notes:
+- Install with RobustBoot 0.7 or newer
+- Replacing <OLD> erases it with its files: copy what you need first
+- ugg: <state>; no cameras
+- <what is not tried>
+- adb gives a root shell: not for a phone with private data
+- Send logs privately
+
+⬇️Download: github.com/srisurya97/RobustOS-UbuntuTouch/releases/tag/v<VERSION>
+🏠Website: srisurya97.github.io/RobustOS-UbuntuTouch
+🔗Source: github.com/srisurya97/RobustOS-UbuntuTouch
