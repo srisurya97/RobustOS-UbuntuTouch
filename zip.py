@@ -1,5 +1,5 @@
 """zip.py <rootfs.img> <boot.img> <update-binary> <os-release> <version> <out.zip>: the installer zip"""
-import hashlib, os, sys, zipfile
+import hashlib, os, struct, sys, zipfile
 rootfs, boot, script, osr, version, out = sys.argv[1:]
 size = os.path.getsize(rootfs)
 assert size % (1 << 20) == 0 and size < 1 << 32
@@ -23,4 +23,8 @@ package_extract_file("boot.img", "/dev/block/by-name/boot");
     i = info("rootfs.img"); i.file_size = size
     with z.open(i, "w") as w, open(rootfs, "rb") as f:
         while b := f.read(1 << 22): w.write(b)
+# Newer Pythons write "size: see the ZIP64 field" (ffffffff) in front of a file over 2 GiB. The unzip in recoveries
+# (busybox) does not read that field and stops, so the real sizes go there: they fit, the file is under 4 GiB.
+with open(out, "r+b") as f:
+    f.seek(i.header_offset + 18); f.write(struct.pack("<II", i.compress_size, i.file_size))
 print(out, os.path.getsize(out) >> 20, "MiB")

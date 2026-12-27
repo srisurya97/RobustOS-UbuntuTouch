@@ -8,8 +8,9 @@ Dates are year-month-day. The kernel's own list is changelog.txt in RobustBoot-l
 - Kernel 7.4.0-RobustBoot-mainline with the maker's own panel values: the panel is asked at its start and every
   5 seconds whether it runs, and is started again when it does not.
 - Redmi 4X: full brightness is as bright as the maker meant it (20 mA instead of 15).
+- The installer zip: made so that the unzip of recoveries reads the size of the system in it, whatever Python built it.
 - USB: the controller gets the clock, memory bandwidth and voltage the maker gives it, while a cable is in.
-- The installed system started on a Redmi 4X with this kernel and its modules: screen off and on, touch, Wi-Fi,
+- Installed fresh from the zip on a Redmi 4X, and started twice: screen off and on, touch, Wi-Fi,
   Bluetooth, sound card, graphics and sensors are found.
 
 
