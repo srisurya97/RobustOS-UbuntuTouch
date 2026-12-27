@@ -2,8 +2,8 @@ RobustOS-UbuntuTouch: what changed, version by version, newest first.
 Dates are year-month-day. The kernel's own list is changelog.txt in RobustBoot-linux.
 
 
-0.2 (not released yet)
-----------------------
+0.2 (2026-12-27)
+----------------
 - A press of the power button while the system starts no longer switches the phone off.
 - Kernel 7.4.0-RobustBoot-mainline with the maker's own panel values: the panel is asked at its start and every
   5 seconds whether it runs, and is started again when it does not.
