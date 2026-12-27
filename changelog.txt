@@ -2,11 +2,13 @@ RobustOS-UbuntuTouch: what changed, version by version, newest first.
 Dates are year-month-day. The kernel's own list is changelog.txt in RobustBoot-linux.
 
 
-Next version (not released)
----------------------------
+0.2 (not released yet)
+----------------------
+- A press of the power button while the system starts no longer switches the phone off.
 - Kernel 7.4.0-RobustBoot-mainline with the maker's own panel values: the panel is asked at its start and every
   5 seconds whether it runs, and is started again when it does not.
 - Redmi 4X: full brightness is as bright as the maker meant it (20 mA instead of 15).
+- USB: the controller gets the clock, memory bandwidth and voltage the maker gives it, while a cable is in.
 - The installed system started on a Redmi 4X with this kernel and its modules: screen off and on, touch, Wi-Fi,
   Bluetooth, sound card, graphics and sensors are found.
 
