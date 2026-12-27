@@ -70,7 +70,7 @@ People and projects: [CREDITS.md](CREDITS.md).
 | `installer/`, `zip.py`, `bootimg.py` | the installer, packing the zip, boot images |
 | `tools/` | `firmware.sh`: collect the firmware from a phone; `screenshot.py`: a picture of the screen |
 | `site/`, `.github/workflows/` | the web page |
-| `docs/` | the documents |
+| `docs/` | the documents; `docs/brand/`: logo and watermark |
 | `VERSION`, `changelog.txt`, `Dockerfile` | this version, all versions, the build container |
 
 ## Documents

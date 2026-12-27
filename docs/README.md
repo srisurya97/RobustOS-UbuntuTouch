@@ -10,6 +10,7 @@
 | [HOW-TO.md](HOW-TO.md) | adding an app, a service, a repair |
 | [PORTING.md](PORTING.md) | adding a phone |
 | [FAULTS.md](FAULTS.md) | every fault so far: cause, how it was found, repair |
+| [brand/README.md](brand/README.md) | logo, mark, icon, watermark, cover: the files and their rules |
 | [TODO.md](TODO.md) | what is pending |
 | [templates/RELEASE-FILES.md](templates/RELEASE-FILES.md), [release-notes.md](templates/release-notes.md), [telegram.txt](templates/telegram.txt) | for a release |
 
